@@ -1,0 +1,32 @@
+package com.product_blockchain.product_blockchain.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+import lombok.Data;
+
+@Data
+public class SignupRequest {
+    @NotBlank
+    @Size(min = 3, max = 50)
+    private String name;
+
+    @Email
+    @NotBlank
+    private String email;
+
+    @NotBlank
+    @Size(min = 6, max = 100)
+    private String password;
+
+    @NotBlank
+    @Size(min = 10, max = 15)
+    private String phone;
+
+    @NotBlank
+    @Size(min = 5, max = 200)
+    private String address;
+
+    private String storeName;
+    private String businessLicense;
+}
