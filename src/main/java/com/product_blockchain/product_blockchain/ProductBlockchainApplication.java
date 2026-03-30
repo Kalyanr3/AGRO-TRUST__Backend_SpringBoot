@@ -7,7 +7,8 @@ import org.springframework.boot.autoconfigure.jackson.Jackson2ObjectMapperBuilde
 import java.nio.charset.StandardCharsets;
 
 @SpringBootApplication
-public class ProductBlockchainApplication
+public class ProductBlockchainApplication {
+
 	public static void main(String[] args) {
 		SpringApplication.run(ProductBlockchainApplication.class, args);
 	}
